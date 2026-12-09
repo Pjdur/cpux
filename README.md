@@ -14,6 +14,7 @@ Current widgets:
 - Text
 - Buttons
 - Text Input
+- Checkboxes
 
 CPUX is not finished yet though. The code is majorly
 documented (the coverage is 95.24% on [docs.rs/cpux](https://docs.rs/cpux)). If you want to help, please do!
